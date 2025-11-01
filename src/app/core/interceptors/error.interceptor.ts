@@ -23,7 +23,7 @@ export const errorInterceptor: HttpInterceptorFn = (req, next) => {
               code: 403,
               message: 'No tienes permisos para acceder a esta sección.',
             },
-          });
+          }); 
           return of();
  
         case 500:

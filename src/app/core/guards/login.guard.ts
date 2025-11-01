@@ -16,4 +16,4 @@ export const loginGuard: CanActivateFn = (route, state) => {
     }),
     map((isValid) => !isValid) // solo deja pasar si NO está logeado
   );
-};
+}; 

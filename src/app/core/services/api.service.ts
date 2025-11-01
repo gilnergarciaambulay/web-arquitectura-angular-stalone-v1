@@ -20,7 +20,7 @@ export class ApiService {
 
     return headers;
   }
- 
+  
   private handleError(error: any): Observable<never> {
 /*     if (error.status === 401) {
       // lógica para cerrar sesión global si quieres

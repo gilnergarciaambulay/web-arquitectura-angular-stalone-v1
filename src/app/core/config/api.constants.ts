@@ -4,4 +4,4 @@ export const ApiConstants = {
     GET_VALIDAR_TOKEN:'user/checkToken',
     POST_REFRESH_TOKEN:'user/refreshToken'
   }
-};
+}; 

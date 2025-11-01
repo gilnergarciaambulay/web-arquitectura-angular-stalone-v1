@@ -11,7 +11,7 @@ import { Router, RouterOutlet } from '@angular/router';
   styleUrl: './error-page.component.css',
 })
 export class ErrorPageComponent {
-  code: number = 0;
+  code: number = 0; 
   message: string = '';
 
   /*   constructor(private route: ActivatedRoute) {

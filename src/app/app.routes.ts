@@ -11,7 +11,7 @@ export const routes: Routes = [
       import('./features/backoffice/backoffice.routes').then(
         (m) => m.BACKOFFICE_ROUTES
       ),
-  },
+  }, 
 
   {
     path: Route.STOREFRONT.CLIENT_PATH,

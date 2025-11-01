@@ -13,7 +13,7 @@ import { FooterComponent } from './components/footer/footer.component';
 })
 export class BackofficeLayoutComponent implements OnInit {
   ngOnInit(): void {
-   this.checkScreenSize();
+   this.checkScreenSize(); 
   }
 
   isSidebarCollapsed = false;

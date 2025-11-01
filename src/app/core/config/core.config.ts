@@ -5,3 +5,4 @@ import { authInterceptor } from "../interceptors/auth.interceptor";
 export const CORE_CONFIG = [
   provideHttpClient(withInterceptors([authInterceptor])),
 ];
+ 

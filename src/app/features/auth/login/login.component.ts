@@ -19,7 +19,7 @@ export class LoginComponent implements OnInit {
     usuario: '',
     contrasenia: '',
   };
-
+ 
   mensaje = '';
   cargando = false;
 

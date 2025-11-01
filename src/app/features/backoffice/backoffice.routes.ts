@@ -14,4 +14,4 @@ export const BACKOFFICE_ROUTES: Routes = [
       { path: 'defectos', component: DefectosComponent }
     ],
   },
-];
+]; 

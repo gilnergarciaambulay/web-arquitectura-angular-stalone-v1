@@ -20,4 +20,4 @@ export interface LoginResponseInterface {
         "codigoEmpleado": "010146"
     },
     "confirmacion": true
-} */
+} */ 
